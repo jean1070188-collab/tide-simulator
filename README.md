@@ -1,8 +1,4 @@
-# tide-simulator
-Interactive Sun-Earth-Moon Tide Simulator
 🌍 日月地潮汐互動模擬器
-
-Sun–Earth–Moon Tide Simulator
 
 透過互動式模擬，探索太陽、地球與月球之間的引力關係，以及潮汐形成的科學原理。
 
@@ -10,11 +6,6 @@ Sun–Earth–Moon Tide Simulator
 
 模擬器結合天體運動視覺化、萬有引力定律、潮汐形變與潮汐週期分析，協助使用者從科學探究的角度理解潮汐形成機制。
 
-🌐 線上模擬器
-
-點此開啟日月地潮汐模擬器
-
-啟用 GitHub Pages 後，請將 YOUR-USERNAME 替換為自己的 GitHub 使用者名稱。
 
 ✨ 模擬器主要功能
 
